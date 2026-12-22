@@ -1,7 +1,28 @@
 #include<iostream>
 using namespace std;
 
-//Write the function printO() here
+int printO(int a,int b){
+    string o = "O";
+    if( a > 0 and b > 0){
+    
+        for(int i = 0;i<a;i++) {
+            for(int a = 0;a<b;a++){
+           cout << o; 
+            
+        }
+        cout << "\n";
+        }
+    }else{
+             cout << "Invalid input"; 
+        }
+       
+    
+    
+    
+    
+    
+    return 0;
+}
 
 int main(){
 	
